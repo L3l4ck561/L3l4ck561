@@ -9,7 +9,7 @@
 ---
 
 <p align="right">
-  <img src="https://skillicons.dev/icons?i=python,javascript,cpp,typescript" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,typescript,docker,nodejs" />
 </p>
  <p align="center">
   
